@@ -1,0 +1,32 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Szukaj"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Brak wyników"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Pokaż wszystkie wyniki"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Pokaż wszystkie wyniki w „{context}”"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Pokaż wszystkie wyniki poza „{context}”"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Wyniki wyszukiwania dla „{query}”"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Przeszukaj dokumentację"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Wszędzie"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Znaleziono 1 dokument|Znaleziono {count} dokumenty|Znaleziono {count} dokumentów"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nie znaleziono dokumentów"
+  }
+}

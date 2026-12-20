@@ -1,0 +1,9 @@
+{
+  "label": "Polisy",
+  "position": 1,
+  "collapsed": false,
+  "link": {
+    "type": "doc",
+    "id": "backend/policies/index"
+  }
+}
