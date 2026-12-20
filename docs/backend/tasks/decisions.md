@@ -20,16 +20,6 @@ Dlaczego moduł działa tak, a nie inaczej. Przy każdej decyzji: co ustalono, z
 - **Dlaczego:** polisy wskazują na zadanie (KPI, widoczność). Usunięte zadanie ukryłoby się za polisą.
 - **Realizacja:** uprawnienie `Tasks.Delete` usunięte. Stan zamknięcia (`isClosed`) ustawia tylko agregat, a ograniczenie w bazie pilnuje zgodności ze statusem.
 
-### Status `LeadConverted` zamiast `NewSales`
-
-- **Decyzja:** końcowy status leadu po konwersji to `LeadConverted`.
-- **Dlaczego:** stary status nazywał się tak samo jak rodzaj zadania `NewSales`, co myliło UI i raporty.
-
-### Dni w polskiej strefie, momenty w UTC
-
-- **Decyzja:** termin, koniec ochrony i dzień wygaśnięcia to dni kalendarzowe w Polsce; momenty (zmiana statusu, aktywność) w UTC.
-- **Realizacja:** jak w module Polisy: czas z `IClock`, dni przez `IDateHelper`.
-
 ### Istniejące dane przekonwertowane na miejscu
 
 - **Decyzja:** stare zadania zostają (te same identyfikatory, polisy dalej na nie wskazują). Enumy liczbowe zamieniono na tekst, brakujące pola uzupełniono z polis i historii.
@@ -47,11 +37,6 @@ Dlaczego moduł działa tak, a nie inaczej. Przy każdej decyzji: co ustalono, z
 - **Decyzja:** gdy w zadaniu jest wystawiona polisa i żadna nie czeka, zadanie przechodzi na `PolicyIssued`. Przez 48 h można dopiąć kolejną polisę (np. AC w innym TU).
 - **Dlaczego:** agent nie powinien pamiętać o ręcznym zamykaniu, a klient często kupuje OC i AC w różnych TU.
 - **Realizacja:** zdarzenie zawarcia polisy obsługiwane w tej samej transakcji. Inny status końcowy pomija oczekujące polisy.
-
-### Co wolno, mówi backend
-
-- **Decyzja:** UI nie liczy uprawnień ani dozwolonych statusów.
-- **Realizacja:** szczegóły zadania mają flagi `permissions` i listy statusów, a `GET workflow` zwraca całą macierz przejść.
 
 ### Niski priorytet tylko dla cross-sell
 

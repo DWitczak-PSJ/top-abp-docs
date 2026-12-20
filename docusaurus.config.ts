@@ -11,10 +11,10 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://grupapsj.github.io',
+  url: 'https://dwitczak-psj.github.io',
   baseUrl: '/top-abp-docs/',
 
-  organizationName: 'grupapsj',
+  organizationName: 'DWitczak-PSJ',
   projectName: 'top-abp-docs',
 
   onBrokenLinks: 'throw',
