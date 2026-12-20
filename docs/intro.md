@@ -16,3 +16,9 @@ Przewodniki po modułach opisują przepływy, reguły biznesowe, uprawnienia i k
 
 - [Polisy](./backend/policies/index.md): przewodnik dla frontendu i [decyzje biznesowe](./backend/policies/decisions.md)
 - [Zadania](./backend/tasks/index.md): przewodnik dla frontendu i [decyzje biznesowe](./backend/tasks/decisions.md)
+
+## Insurer Gateway
+
+Osobna usługa z integracjami z towarzystwami ubezpieczeniowymi: kalkulacje, wnioski, finalizacja, płatności, anulowanie i dokumenty polis. Wywołuje ją backend.
+
+- [Insurer Gateway](./insurer-gateway/index.md): API, błędy, konfiguracja i wdrożenie oraz [decyzje techniczne](./insurer-gateway/decisions.md)

@@ -1,0 +1,9 @@
+{
+  "label": "Zadania",
+  "position": 2,
+  "collapsed": false,
+  "link": {
+    "type": "doc",
+    "id": "backend/tasks/index"
+  }
+}

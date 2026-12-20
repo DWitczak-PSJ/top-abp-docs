@@ -1,0 +1,9 @@
+{
+  "label": "Insurer Gateway",
+  "position": 3,
+  "collapsed": false,
+  "link": {
+    "type": "doc",
+    "id": "insurer-gateway/index"
+  }
+}

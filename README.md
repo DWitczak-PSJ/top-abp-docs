@@ -13,6 +13,7 @@ docs/
       form.md … timeline.md przewodnik dla frontendu, strona na temat
       reference.md          uprawnienia i kody błędów
       decisions.md          decyzje biznesowe i ich realizacja
+  insurer-gateway/          Insurer Gateway (usługa integracji z TU)
 ```
 
 Nowy moduł backendu: folder `docs/backend/<moduł>/` z `_category_.json`, `index.md` (przegląd) i stronami tematycznymi, oraz link w `docs/intro.md`. Kolejność w sidebarze ustala `sidebar_position` we frontmatterze.
