@@ -15,3 +15,4 @@ Repozytorium: [grupapsj/top-abp-backend-2.0](https://github.com/grupapsj/top-abp
 Przewodniki po modułach opisują przepływy, reguły biznesowe, uprawnienia i kody błędów. Szczegóły pól i typów są w Swaggerze API (`/swagger`).
 
 - [Polisy](./backend/policies/index.md): przewodnik dla frontendu i [decyzje biznesowe](./backend/policies/decisions.md)
+- [Zadania](./backend/tasks/index.md): przewodnik dla frontendu i [decyzje biznesowe](./backend/tasks/decisions.md)

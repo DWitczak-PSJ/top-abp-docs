@@ -12,7 +12,7 @@ const config: Config = {
   },
 
   url: 'https://grupapsj.github.io',
-  baseUrl: '/',
+  baseUrl: '/top-abp-docs/',
 
   organizationName: 'grupapsj',
   projectName: 'top-abp-docs',
